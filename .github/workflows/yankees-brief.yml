@@ -4,7 +4,10 @@ on:
   schedule:
     # 7:00 AM Eastern Time / 11:00 UTC (UTC-4 during EDT)
     # Staggered 35 minutes after Padres to avoid resource contention.
-    - cron: "0 11 * * *"
+    # MLB season only: from Mar 20 (spring games wind down, Opening Day is late March)
+    # through Oct 31 (end of the postseason). Off-season runs are skipped.
+    - cron: "0 11 20-31 3 *"
+    - cron: "0 11 * 4-10 *"
   workflow_dispatch:
     inputs:
       force_send:
