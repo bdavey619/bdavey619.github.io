@@ -4,7 +4,10 @@ on:
   schedule:
     # 5:00 AM Pacific Time / 8:00 AM Eastern / 12:00 UTC (UTC-7 during PDT)
     # Staggered 60 minutes after Yankees (0 11) to avoid resource contention.
-    - cron: "0 12 * * *"
+    # MLB season only: from Mar 20 (spring games wind down, Opening Day is late March)
+    # through Oct 31 (end of the postseason). Off-season runs are skipped.
+    - cron: "0 12 20-31 3 *"
+    - cron: "0 12 * 4-10 *"
   workflow_dispatch:
     inputs:
       force_send:

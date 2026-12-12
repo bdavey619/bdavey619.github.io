@@ -4,7 +4,10 @@ on:
   schedule:
     # 5:35 AM Pacific Time / 8:35 AM Eastern / 12:35 UTC (UTC-7 during PDT)
     # Staggered 35 minutes after Giants (0 12) to avoid resource contention.
-    - cron: "35 12 * * *"
+    # MLB season only: from Mar 20 (spring games wind down, Opening Day is late March)
+    # through Oct 31 (end of the postseason). Off-season runs are skipped.
+    - cron: "35 12 20-31 3 *"
+    - cron: "35 12 * 4-10 *"
   workflow_dispatch:
     inputs:
       force_send:

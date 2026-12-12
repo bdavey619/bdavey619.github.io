@@ -4,7 +4,10 @@ on:
   schedule:
     # 6:25 AM Eastern Time / 10:25 UTC (UTC-4 during EDT)
     # Shifted from 6:15 to give email a 6:25–6:30 AM ET landing window.
-    - cron: "25 10 * * *"
+    # MLB season only: from Mar 20 (spring games wind down, Opening Day is late March)
+    # through Oct 31 (end of the postseason). Off-season runs are skipped.
+    - cron: "25 10 20-31 3 *"
+    - cron: "25 10 * 4-10 *"
   workflow_dispatch:
     inputs:
       force_send:

@@ -8,7 +8,7 @@
   var root = document.documentElement,
       btn = document.querySelector('.theme-toggle'),
       os = window.matchMedia('(prefers-color-scheme: dark)'),
-      colors = { light: '#fbfcfc', dark: '#0d2a31' };
+      colors = { light: '#ffffff', dark: '#16181b' };
 
   try { localStorage.removeItem('theme'); } catch (e) {} // legacy key
 
