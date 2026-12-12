@@ -52,18 +52,16 @@ Note the order. The finance credential is what makes the claim *credible*, not
 what makes it *interesting*. Leading with it turns the site into a résumé, and a
 résumé is exactly what the work is better than.
 
-**So it comes second, not never.** Two short paragraphs sit under the headline:
+**The site doesn't mention the day job.** The intro under the headline is one
+plain line naming the range and the approach:
 
-1. Who I am in one clause ("By day I lead finance at a software company"), then
-   the range of what I build, named by what each thing makes visible: the season
-   in your cooking, the game worth your evening, what a stock price is quietly
-   assuming, the month a city is most itself.
-2. How I build: things I want to come back to, that refresh on their own and
-   check their own work. This is the product approach, and it is what separates
-   these from one-off demos.
+> Food, sports, markets and cities. Things I want to come back to, so most of
+> them update themselves.
 
-Keep both paragraphs true. If a project stops refreshing or stops checking
-itself, the sentence has to change, not the project's label.
+A longer two-paragraph intro that opened with "By day I lead finance at a
+software company" was tried in December 2026 and cut: too much before the work,
+and the day job pulled focus from the claim. Keep the intro true: if most
+projects stop updating themselves, the line has to change.
 
 ## What this site is not
 
