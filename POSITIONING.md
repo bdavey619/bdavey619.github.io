@@ -2,7 +2,7 @@
 
 *What this site is for, and how to decide what belongs on it.*
 
-Last updated: 15 August 2026
+Last updated: 12 December 2026
 
 ---
 
@@ -19,8 +19,8 @@ On the page it reads as the headline:
 
 "Notice" is deliberate, not decorative. It is already the load-bearing verb
 across the work — Seasonal's stated goal is *"I started noticing the year,"* The
-Local Season is about noticing routines, Must Watch is about what is worth
-noticing tonight. Earlier drafts ended on "how you see a familiar one," which
+Local Season is about noticing routines, State of the League is about which
+teams are actually moving. Earlier drafts ended on "how you see a familiar one," which
 was an abstraction standing in for the real thing.
 
 Shifting perspective is the reason the projects exist. It's not a side effect of
@@ -52,6 +52,19 @@ Note the order. The finance credential is what makes the claim *credible*, not
 what makes it *interesting*. Leading with it turns the site into a résumé, and a
 résumé is exactly what the work is better than.
 
+**So it comes second, not never.** Two short paragraphs sit under the headline:
+
+1. Who I am in one clause ("By day I lead finance at a software company"), then
+   the range of what I build, named by what each thing makes visible: the season
+   in your cooking, the game worth your evening, what a stock price is quietly
+   assuming, the month a city is most itself.
+2. How I build: things I want to come back to, that refresh on their own and
+   check their own work. This is the product approach, and it is what separates
+   these from one-off demos.
+
+Keep both paragraphs true. If a project stops refreshing or stops checking
+itself, the sentence has to change, not the project's label.
+
 ## What this site is not
 
 - **Not a personal library.** The original build was organized around four
@@ -77,19 +90,25 @@ If the only honest answer describes a feature ("you'd see the schedule"), the
 project isn't ready to be shown — or the framing isn't found yet. If the answer
 requires two sentences of setup, the framing isn't found yet either.
 
-Worked examples:
+Worked examples (as they appear on the homepage):
 
 | Project | The line | Its structure |
 |---|---|---|
-| Seasonal | Keep the meal. Change the season. Your cooking stays exactly as it is, and starts to taste like the month. | imperative pair, then consequence |
-| Why Today | A day's news, turned into the question it quietly raises. | noun phrase, transformation |
-| Must Watch | Twenty games tonight. One is worth your evening — here's which, and why. | number, then narrowing |
-| Morning Brief | Yesterday's game, and what it sets up tonight. | past into future |
+| Seasonal | Keep the meal. Change the season. | imperative pair |
+| State of the League | Who's rising, who's fading, and why. | paired questions, then the reason |
+| Cash Compounders | A price is a forecast. Some are too gloomy. | claim, then the catch |
+| World Economies | Twelve economies, read like annual reports. | number, then analogy |
 | The Local Season | Not the best month to visit. The month a city is most itself. | negation, then correction |
-| World Cup Guide | Know what's at stake before kickoff, not just who's playing. All 48 teams, and how each one got here. | negation, then inventory |
+| Morning Brief | Yesterday's game, and what it sets up tonight. | past into future |
+| World Cup Guide | Know what's at stake before kickoff, not just who's playing. | negation, then inventory |
 | Debt Cycle Explainer | The slow arithmetic behind a sudden currency crisis. | slow against sudden |
-| Operation Epic Fury | How a conflict escalates — the shape of a spiral, drawn while it was happening. | mechanism, then provenance |
+| Operation Epic Fury | The shape of a spiral, drawn while it was happening. | mechanism, then provenance |
 | Dockside Market | The price of fish, and what it gives away about the water. | object, then revelation |
+
+Retired from the homepage in November and December 2026: Why Today ("A day's
+news, turned into the question it quietly raises") and Must Watch ("Twenty
+games tonight. One is worth your evening"). Their pages still resolve; they are
+not linked.
 
 ## Copy rules
 
@@ -116,128 +135,94 @@ Worked examples:
 
 ## Design
 
-**Ground: Marine (`#dbe3e8`), a cool grey-blue — the June-gloom morning.** Not a
-style preference. Eight of the nine project screenshots have warm near-white
-edges (luminance 230–253), so any warm paper ground lets them dissolve into the
-page. Cool separates them by hue; the shadow under each one separates them by
-depth. Dark mode is Pacific (`#0d2a31`) — deep water.
+Rebuilt in November and December 2026 after a simpler personal site made the
+case for plain text: one column, no images, nothing to wait for.
 
-**Accent: deep teal (`#0b5d68`), Pacific in daylight.** It carries the second
-half of the headline and every "View →". Analogous to the ground rather than
-fighting it, and it clears AA at small sizes, so it works on labels and not just
-display type. An earlier vermilion read as sunset-orange and belonged to a
-warmer palette than this one.
+**Text only, one file.** The homepage is a single HTML file with inline CSS and
+a few lines of JS for the theme toggle: about 10 KB, no web fonts, no
+screenshots, no scroll animation. It should appear the moment someone taps the
+link. The project screenshots in `assets/projects/` are no longer used.
 
-**One hero, above everything.** The first project a visitor sees is the one
-that is both actively worked on and the one I'm proudest of right now — no group
-heading above it, larger than any other item. Today that's Seasonal. The hero is
-a standing slot, not a permanent assignment: it changes when the answer to
-"proudest thing currently running" changes.
+**Palette: Classic.** White ground, near-black text, one blue (`#2563c9`; dark
+mode `#7aa7f2` on `#16181b`). Blue is reserved for the second half of the
+headline, so the claim is the one thing in colour. Project names are
+near-black and turn blue with an underline on hover. The rest of the site (the
+shared stylesheet, the Morning Briefs, Morning Edition, feedback) uses the same
+tokens; the team briefs keep their own team accent.
 
-**Hierarchy is the point.** Each group leads with one featured project at full
-width and follows with the rest as smaller cards. Nine projects at identical
-visual weight is what made an earlier version read as a list rather than a
-portfolio — and equal weight also contradicts ordering by argument strength.
+**Hierarchy carries the lifecycle.** Three groups, each quieter than the one
+above it, separated by a hairline rule:
 
-**The featured slot goes to the project that makes the group's case best** — with
-one exception worth remembering: the Debt Cycle Explainer is a wholly dark page
-(luminance 6–18 top to bottom, no light section and no theme toggle), so as a
-full-width feature it punched a black hole through the layout. Operation Epic
-Fury leads "Patterns underneath" instead, and Debt Cycle sits in a card where
-its darkness is an accent rather than a wall.
+- **Working on now**: 20px bold names, full-strength description, a small blue
+  dot before the status. Seasonal, State of the League, Cash Compounders, World
+  Economies.
+- **Still tinkering**: same layout at 17px, muted description. The Local Season.
+- **Point in time**: 16px regular names, small muted description. Morning Brief
+  (off-season), World Cup Guide, Debt Cycle Explainer, Operation Epic Fury,
+  Dockside Market.
+
+An earlier pass gave every project the same weight and the page blurred into
+one list; the tagline and the project names were the same blue and the same
+size. Don't flatten it again.
+
+**Copy length.** Descriptions in Working on now should fit on one line on a
+phone. Lower tiers may wrap rather than lose the half of a line that makes it
+work ("sudden" in the Debt Cycle line, "Not the best month to visit").
+
+**Header and footer** are the same on every page: name and "Building in San
+Diego" on the left, the theme toggle on the right; LinkedIn, GitHub and email
+as centred icons at the bottom. No text links in the footer.
 
 ## Theme
 
-The site never reads the clock to decide light or dark. Resolution order:
+Resolution order:
 
-1. **A deliberate choice.** Clicking the toggle stores `theme-choice` and that
-   wins from then on, on that browser.
-2. **The operating system**, via `prefers-color-scheme`. With no stored choice
-   the page is left unstamped and CSS drives it, which means the site follows
-   OS changes live — including macOS "Auto", which does switch at sunrise and
-   sunset. That is the only way time of day reaches this site, and it reaches
-   it through the visitor, not through us.
-3. **Local time**, only if the OS reports `no-preference`. Today's browsers
-   never report that — they collapse it to `light` — so this branch is correct
-   but inert. It exists so the behaviour is right if that ever changes.
+1. **A deliberate choice.** Clicking the toggle stores `theme-choice`, and that
+   wins from then on, on that browser, on every page.
+2. **Phones default to dark.** With no stored choice, a viewport 640px wide or
+   narrower is stamped dark before first paint.
+3. **Otherwise the operating system**, via `prefers-color-scheme`, followed live.
 
 Two rules worth keeping:
 
 - **Only a click writes to storage.** An earlier version persisted the theme on
-  every page load, including when it was merely reflecting the OS, so a first
-  visit silently pinned the site forever and it stopped following the OS. If
-  you touch this code, keep `setItem` inside the click handler and nowhere else.
-- **The bootstrap must stay inline in `<head>`, above the stylesheet.** It is
-  what prevents a stored choice from flashing the opposite theme on first paint.
+  every page load, so a first visit silently pinned it forever. Keep `setItem`
+  inside the click handler and nowhere else.
+- **The bootstrap stays inline in `<head>`, above the styles**, so a stored
+  choice never flashes the opposite theme on first paint.
 
 ## Structure
 
-The homepage is the work. There is no separate projects index — for fewer than
-a dozen projects it's a click of friction buying nothing, and it lets the
-homepage get away with saying nothing.
+The homepage is the work. There is no separate projects index.
 
-Group projects by **lifecycle**: what is still running, and what was made for a
-moment and finished.
+Group projects by **how actively they're being worked on**, not by topic:
 
-- **Still running** — *What I use, and still add to.* Seasonal (hero), Why
-  Today, Must Watch, Morning Brief, The Local Season.
-- **Point in time** — *Built for a moment. Finished, and still worth reading.*
-  World Cup Guide, Debt Cycle Explainer, Operation Epic Fury, Dockside Market.
+- **Working on now**: still being built and improved, on a cadence.
+- **Still tinkering**: real and live, improved now and then.
+- **Point in time**: finished on purpose, paused for the season, or retired.
 
-**This reverses an earlier rule in this document, deliberately.** The site used
-to group by the kind of shift a project produced — "Worth your attention",
-"Patterns underneath", "Where you are" — and that doc said never to group by
-recency or status. Two things broke it. "Patterns underneath" lost both members
-to the archive tier, and promoting Seasonal to the hero left "Where you are"
-with a single project. A taxonomy where two of three categories collapse is not
-describing the work anymore.
+A taxonomy by kind of shift ("Worth your attention", "Patterns underneath",
+"Where you are") was tried and dropped when two of its three groups collapsed.
+The thesis lives in the headline and the one-line shift under each project.
 
-The thesis did not move out of the site, it moved out of the *headers*. It now
-lives in the headline and in the one-line shift under each project, which is
-where it was always doing the real work. The group headers now answer the
-question a visitor actually has: is this thing alive, and is he still doing it?
+## Status
 
-A project belongs in **Point in time** when it finished on purpose. That is not
-the same as abandoned, and the labels keep the difference visible.
+Each project carries a short factual status; cadence and scope live there so
+the description never spends words on them.
 
-## Status, and what's earned a place
+- Working on now and Still tinkering show scope or cadence: "December edition",
+  "NFL & NBA", "Daily", "12 economies", "24 cities". Update Seasonal's edition
+  label each month.
+- Point in time shows a date, plus **Retired** when something built to keep
+  going was stopped (Dockside Market still serves February prices), or
+  **Off-season** for something seasonal (Morning Brief).
 
-Every project on the page carries one of three states, and they are factual, not
-flattering:
+**Complete vs Retired is worth protecting.** Lumping them together would either
+flatter the thing that broke or insult the projects that finished.
 
-- **Live** — updating on a cadence, or publishing new editions. Seasonal
-  (monthly), Morning Brief (daily cron, four teams), Must Watch (weekly cron),
-  Why Today (11 editions). Only the Live dot pulses.
-- **Building** — real and reachable, not on a cadence, still being worked on.
-  The Local Season (two city-months).
-- **Complete** — finished on purpose. The World Cup Guide did its job while the
-  tournament was on; the Debt Cycle Explainer and Operation Epic Fury are static
-  by design. A six-month-old explainer is not stale, it is done.
-- **Retired** — built to keep going, and stopped. Dockside Market only. It is
-  still serving February prices, so the label is doing real work: it tells a
-  visitor the stale data is known, not neglected. Fix the pipeline or take the
-  page down deliberately.
-
-The distinction between **Complete** and **Retired** is the one worth
-protecting. Lumping them together would either flatter the thing that broke or
-insult the three that finished.
-
-The site is the work and nothing else. Photos was removed in August 2026 — a
-second thing competing for the footer, and 86 MB of unresized camera JPEGs on a
-page linked from everywhere. Sections with nothing in them get deleted, not
-published with a "nothing here yet" placeholder, and sections that are no longer
-part of the argument get deleted too.
-
-**Status markers carry meaning in shape, never in colour alone.** Live is a
-filled dot, Building is half-filled, Complete is a hollow ring, Retired is a
-flat dash. Four states that read apart at a glance and survive being printed,
-dimmed, or seen by someone who can't separate the hues.
-
-**The screenshots are art-directed for mobile.** Below 620px a `<picture>` swaps
-the 3:1 desktop slice for a 4:3 crop zoomed into one legible element, because
-the desktop crop renders about 150px tall on a phone and its text becomes
-texture. Never fix this by cropping the wide image with CSS — the content is
-centred, so a left crop truncates headlines mid-word.
+**Morning Brief runs in the MLB season only.** The four team workflows are
+scheduled March 20 to October 31 and skip the off-season. Its homepage status
+changes back to live in March.
 
 ## Open threads
 
@@ -247,6 +232,9 @@ centred, so a left crop truncates headlines mid-word.
 - **Seasonal's URL** is `/seasonal-basket/` because that's the repo name, but
   the product is called Seasonal everywhere else. Rename the repo, or accept the
   mismatch.
+- **Morning Brief in the off-season.** The link goes to the Padres page,
+  which shows the last brief of the season all winter. Consider an off-season
+  note on the brief pages.
 - **Same Sun, Different Day** doesn't exist yet and is probably the single
   purest version of the idea: sunrise/sunset data as a way of understanding how
   a place feels. The raw material is already in The Local Season's schema
