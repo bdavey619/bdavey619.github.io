@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Brett Davey</title>
   <meta name="description" content="I build small things that change what you notice. Projects about attention, hidden patterns, and seeing a place for what it is.">
-  <meta name="theme-color" content="#fbfcfc" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0d2a31" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="Brett Davey">
   <meta property="og:description" content="I build small things that change what you notice. Projects about attention, hidden patterns, and seeing a place for what it is.">
   <meta property="og:type" content="website">
@@ -31,14 +31,14 @@
   </script>
   <style>
     :root {
-      --bg: #fbfcfc; --text: #2b3439; --strong: #16232c; --muted: #6b7a82; --link: #0b6e7a; --accent: #0b5d68; --rule: #e6ebee;
+      --bg: #ffffff; --text: #3a3f44; --strong: #1f2328; --muted: #6e7781; --link: #2563c9; --accent: #2563c9; --rule: #eceef0;
     }
     [data-theme="dark"] {
-      --bg: #0d2a31; --text: #cfdcdf; --strong: #eef4f5; --muted: #8ea8ad; --link: #6fc7d1; --accent: #6fc7d1; --rule: #1d4753;
+      --bg: #16181b; --text: #c9cdd2; --strong: #f0f2f4; --muted: #8b929a; --link: #7aa7f2; --accent: #7aa7f2; --rule: #2a2e33;
     }
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
-        --bg: #0d2a31; --text: #cfdcdf; --strong: #eef4f5; --muted: #8ea8ad; --link: #6fc7d1; --accent: #6fc7d1; --rule: #1d4753;
+        --bg: #16181b; --text: #c9cdd2; --strong: #f0f2f4; --muted: #8b929a; --link: #7aa7f2; --accent: #7aa7f2; --rule: #2a2e33;
       }
     }
 
@@ -126,7 +126,7 @@
     (function () {
       var root = document.documentElement, btn = document.querySelector('.theme-toggle'),
           os = window.matchMedia('(prefers-color-scheme: dark)'),
-          colors = { light: '#fbfcfc', dark: '#0d2a31' };
+          colors = { light: '#ffffff', dark: '#16181b' };
       function current() { return root.getAttribute('data-theme') || (os.matches ? 'dark' : 'light'); }
       function paint() {
         var dark = current() === 'dark', set = root.getAttribute('data-theme');
