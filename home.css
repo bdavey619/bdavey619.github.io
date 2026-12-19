@@ -109,3 +109,13 @@ section:last-child{padding-bottom:0}
 }
 .room{display:block;width:100%;height:auto}
 @media(max-width:800px){.room{aspect-ratio:1.75;object-fit:cover;object-position:68% center}}
+
+/* Keep the illustration crops visible on browsers without aspect-ratio. */
+@supports not (aspect-ratio:1){
+ .hero:before,.vespa:before,i:before{display:block;content:""}
+ .hero:before{padding-top:44.07%}
+ .vespa:before{padding-top:62.05%}
+ i:before{padding-top:100%}
+ nav a+a{margin-left:3vw}
+ @media(max-width:800px){.landing .hero:before{padding-top:57.143%}}
+}
