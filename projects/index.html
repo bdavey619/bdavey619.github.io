@@ -1,39 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projects — Brett Davey</title>
-  <meta name="robots" content="noindex">
-  <meta property="og:image" content="https://bdavey.co/assets/og-image.png">
-  <meta property="og:image:width" content="2400">
-  <meta property="og:image:height" content="1260">
-  <meta property="og:image:alt" content="Brett Davey — I build small things that change what you notice.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#16181b" media="(prefers-color-scheme: dark)">
-  <link rel="canonical" href="https://bdavey.co/">
-  <meta http-equiv="refresh" content="0; url=/">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <script>
-    /* Before first paint: apply a stored theme choice so it never flashes.
-       With no choice, CSS follows the OS. */
-    /* Phones default to dark; a tap on the toggle still overrides it. */
-    try {
-      var c = localStorage.getItem('theme-choice');
-      if (c !== 'light' && c !== 'dark' && window.matchMedia('(max-width: 640px)').matches) c = 'dark';
-      if (c === 'light' || c === 'dark') document.documentElement.setAttribute('data-theme', c);
-    } catch (e) {}
-  </script>
-  <link rel="stylesheet" href="../css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projects · Brett Davey</title>
+<meta name="description" content="I work in finance in San Diego. Here are a few things I’ve made about the seasons, cities, markets and sports.">
+<meta name="theme-color" content="#fff1d8">
+<link rel="canonical" href="https://bdavey.co/projects/">
+<link rel="stylesheet" href="../home.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Projects · Brett Davey">
+<meta property="og:description" content="I work in finance in San Diego. Here are a few things I’ve made about the seasons, cities, markets and sports.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bdavey.co/projects/">
+<meta property="og:image" content="https://bdavey.co/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
 </head>
-<body>
-  <div class="container">
-    <main>
-      <p>The work now lives on the <a href="/">home page</a>.</p>
-    </main>
-  </div>
-  <script>window.location.replace('/');</script>
-</body>
-</html>
+<body id="top">
+<header><a class="name" href="../">Brett Davey</a>
+<nav><a href="../">Home</a><a href="mailto:bdavey619@gmail.com">Say hello ↗</a></nav></header>
+<main class="collection">
+<section id="projects">
+<div class="label">Projects &nbsp; / &nbsp; Featured</div>
+<a class="feature" href="https://bdavey.co/seasonal-basket/">
+<div><h1>Seasonal</h1>
+<p>I wanted to know what to buy at the farmers market in December. Somehow I ended up learning how an acorn woodpecker stocks its pantry.</p>
+<p>Seasonal is my illustrated almanac for San Diego. Open it for a weeknight dinner, a drink from the balcony garden, or something to look for at low tide.</p>
+<b>Open the almanac ↗</b></div>
+<img src="../art/book.webp" width="1536" height="1024" alt="Seasonal open to an illustrated December spread with an acorn woodpecker, persimmons, a mussel and rosemary.">
+</a></section>
+<section><div class="label">Other questions I’ve chased</div>
+<div class="projects">
+<a href="https://bdavey.co/the-local-season/"><i></i><h3>The Local Season <span>↗</span></h3><p>When does a city feel most like itself?</p></a>
+<a href="https://bdavey.co/cash-compounder-scanner/"><i></i><h3>Cash Compounders <span>↗</span></h3><p>What’s the stock price assuming about the future?</p></a>
+<a href="https://bdavey.co/state-of-the-league/"><i></i><h3>State of the League <span>↗</span></h3><p>Who’s quietly getting better in the NBA and NFL?</p></a>
+</div>
+<details><summary>Six more projects</summary>
+<a href="https://bdavey.co/world-economies/">World Economies <span>12 economies as annual reports ↗</span></a>
+<a href="https://bdavey.co/padres/">Morning Brief <span>San Diego Padres ↗</span></a>
+<a href="https://bdavey.co/world-cup-guide/">World Cup Guide <span>2026 tournament ↗</span></a>
+<a href="https://bdavey.co/debt-cycle-explainer/">Debt Cycle Explainer <span>Currency crises ↗</span></a>
+<a href="https://bdavey.co/operation-epic-fury/">Operation Epic Fury <span>February 2026 ↗</span></a>
+<a href="https://bdavey.co/dockside-market/">Dockside Market <span>Fish prices · Retired ↗</span></a>
+</details></section>
+
+</main>
+<footer><a href="mailto:bdavey619@gmail.com">Say hello ↗</a>
+<nav><a href="https://github.com/bdavey619">GitHub ↗</a><a href="https://linkedin.com/in/bretttdavey">LinkedIn ↗</a><a href="#top">Back up ↑</a></nav></footer>
+</body></html>
